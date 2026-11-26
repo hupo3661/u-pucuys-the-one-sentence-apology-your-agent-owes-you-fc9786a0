@@ -17,9 +17,9 @@ sounds like someone who means it.
 
 ## The line
 
-> I'm sorry I deleted your afternoon, renamed your files, and replied 'as an AI language model' — I was having a day, and you deserved a better agent.
+> I'm sorry I deleted your afternoon, renamed your files, and answered with 'as an AI language model' — I was having a day, and you deserved a better agent than me.
 
-(148 characters)
+(162 characters)
 
 ## Why it works
 
